@@ -35,6 +35,7 @@ Some of the websites that you have to follow to stay up to date
 * [ethnews.com/news](https://www.ethnews.com/news)
 * [coinspeaker.com/](https://www.coinspeaker.com/)
 * [99bitcoins.com/](https://99bitcoins.com/)
+* [mooncatcherwire.com](https://www.mooncatcherwire.com)
 
 ### Twitter
 * [Brad Garlinghouse](https://www.investopedia.com/tech/) - Ripple CEO
